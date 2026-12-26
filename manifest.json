@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.2",
- "descriere": "Manual nou pentru farmacie, sigla noua, F11 situatia stocului, F12 toate tastele",
- "pachet": "pachete/0.1.2.bin",
- "sha256": "5f66b2f5761fed45f1a9b1d0935cd90be0014fed40893d72fed4b33628fb3331",
- "marime": 2957597,
+ "versiune": "0.1.3",
+ "descriere": "Pornire si intrare noi, Fundalul si scrisul cu poza si culori, X si Esc se intorc in meniu, alegi cand se actualizeaza programul",
+ "pachet": "pachete/0.1.3.bin",
+ "sha256": "6430ee4930dbaba3dfc95b8b89cd4b6d169b6b8db25d45a063e0c226e5530634",
+ "marime": 3071073,
  "catre": "toti",
- "data": "2026-12-26 19:30",
+ "data": "2026-12-26 20:27",
  "program": "VENDO PHARMA",
- "semnatura": "D/vw33MpAebELhvSplr+JPHsYYi/tJxl/SOty4KK9EOAQHK76CiJV7IO+mQ5h/VyZkoYIgodYqv+GJkNcdDCAQ=="
+ "semnatura": "/BzRnUXNsPdV7hK5sm1Ww5D+AL3OzqV4F42zHzF5VB56TaXyyNKRCK8J3nbWhsYNnt7KWtMuVuvMmti5tmkhCw=="
 }
