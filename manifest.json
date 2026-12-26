@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.4",
- "descriere": "Reface drepturile administratorului; pornire si intrare noi, dupa ora; Cititor si scaner; Garantia SGR in Setari; compactare programata; scos modulul Productie",
- "pachet": "pachete/0.1.4.bin",
- "sha256": "e4360b2d1980da31a73e426eb2f7ed002d59f11fa433d0c756c3ed9b0c6f43e4",
- "marime": 3076362,
+ "versiune": "0.1.5",
+ "descriere": "Autentificare noua, pornire fara mesaje, o singura fereastra Despre program, culori la scris si butonul Aplica. Receptia se face din e-Factura, de mana sau din PDF ori XML. Fundalul si scrisul se inchide singur cand treci la altceva.",
+ "pachet": "pachete/0.1.5.bin",
+ "sha256": "d8edebb00156b8c2dd126fdba6b5438e9f4b98378792f6068ad243c26921e64f",
+ "marime": 3082098,
  "catre": "toti",
- "data": "2026-12-26 21:23",
+ "data": "2026-12-26 22:20",
  "program": "VENDO PHARMA",
- "semnatura": "CG/hwK76v502XMjra9RX08jBeJtTPs0v8hAVh4AT+8aqn5aIk29AHJoJWKlPGYDvCHRXuM/te3hWYQSs4z3JBQ=="
+ "semnatura": "N0h5Q8RZ2JhqMxX1twzbY9YEmJjeWXz4QthzF4DMdoE3mSWjKgXHFsFXjwn2R2TyMUgmfEB2sgQmpr5/YOZUBQ=="
 }
