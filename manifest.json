@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.5",
- "descriere": "Autentificare noua, pornire fara mesaje, o singura fereastra Despre program, culori la scris si butonul Aplica. Receptia se face din e-Factura, de mana sau din PDF ori XML. Fundalul si scrisul se inchide singur cand treci la altceva.",
- "pachet": "pachete/0.1.5.bin",
- "sha256": "d8edebb00156b8c2dd126fdba6b5438e9f4b98378792f6068ad243c26921e64f",
- "marime": 3082098,
+ "versiune": "0.1.6",
+ "descriere": "Meniul din stanga in ordine noua. Retete: Case si contracte, cu toate casele de asigurari si OPSNAJ. Casa farmaciei se alege in Datele farmaciei. Retetarul, preparatele si Migratorul sunt mereu pornite.",
+ "pachet": "pachete/0.1.6.bin",
+ "sha256": "45cdd2e7082111627e12a7a508c4e8fa9ec0d5ed764be4edc0da0675464c815e",
+ "marime": 3068223,
  "catre": "toti",
- "data": "2026-12-26 22:20",
+ "data": "2026-12-26 23:07",
  "program": "VENDO PHARMA",
- "semnatura": "N0h5Q8RZ2JhqMxX1twzbY9YEmJjeWXz4QthzF4DMdoE3mSWjKgXHFsFXjwn2R2TyMUgmfEB2sgQmpr5/YOZUBQ=="
+ "semnatura": "dLs+Zk0YX7+3n9SbwJjcKvJXMHpjLEtTJINP6UHhXjLzvHpaHD7SSuvNED2SC1S+81g7jJH7DUhFwGV8nJPfCw=="
 }
