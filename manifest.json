@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.1",
- "descriere": "culori noi la ferestre,servicii de farmacie ,SGR oprit",
- "pachet": "pachete/0.1.1.bin",
- "sha256": "49375637e1ea072c5300c2ba59fb8a123f7fe5a1677500584f1c08f085352e92",
- "marime": 3928947,
+ "versiune": "0.1.2",
+ "descriere": "Manual nou pentru farmacie, sigla noua, F11 situatia stocului, F12 toate tastele",
+ "pachet": "pachete/0.1.2.bin",
+ "sha256": "5f66b2f5761fed45f1a9b1d0935cd90be0014fed40893d72fed4b33628fb3331",
+ "marime": 2957597,
  "catre": "toti",
- "data": "2026-12-26 18:58",
+ "data": "2026-12-26 19:30",
  "program": "VENDO PHARMA",
- "semnatura": "k1CCm6Yliyu1bzFOxYAvOTVUm6hSISWCMFgkqSpDD7MuSRmi2tW+pnugAy1bZpwL8VQzztrE9rAt0CoaUxhlDw=="
+ "semnatura": "D/vw33MpAebELhvSplr+JPHsYYi/tJxl/SOty4KK9EOAQHK76CiJV7IO+mQ5h/VyZkoYIgodYqv+GJkNcdDCAQ=="
 }
