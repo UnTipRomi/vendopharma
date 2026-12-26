@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.3",
- "descriere": "Pornire si intrare noi, Fundalul si scrisul cu poza si culori, X si Esc se intorc in meniu, alegi cand se actualizeaza programul",
- "pachet": "pachete/0.1.3.bin",
- "sha256": "6430ee4930dbaba3dfc95b8b89cd4b6d169b6b8db25d45a063e0c226e5530634",
- "marime": 3071073,
+ "versiune": "0.1.4",
+ "descriere": "Reface drepturile administratorului; pornire si intrare noi, dupa ora; Cititor si scaner; Garantia SGR in Setari; compactare programata; scos modulul Productie",
+ "pachet": "pachete/0.1.4.bin",
+ "sha256": "e4360b2d1980da31a73e426eb2f7ed002d59f11fa433d0c756c3ed9b0c6f43e4",
+ "marime": 3076362,
  "catre": "toti",
- "data": "2026-12-26 20:27",
+ "data": "2026-12-26 21:23",
  "program": "VENDO PHARMA",
- "semnatura": "/BzRnUXNsPdV7hK5sm1Ww5D+AL3OzqV4F42zHzF5VB56TaXyyNKRCK8J3nbWhsYNnt7KWtMuVuvMmti5tmkhCw=="
+ "semnatura": "CG/hwK76v502XMjra9RX08jBeJtTPs0v8hAVh4AT+8aqn5aIk29AHJoJWKlPGYDvCHRXuM/te3hWYQSs4z3JBQ=="
 }
