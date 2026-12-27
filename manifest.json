@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.16",
- "descriere": "Simulare raspuns SIPE si reconciliere pe pozitii cu date fictive, sapte scenarii si manual actualizat.",
- "pachet": "pachete/0.1.16.bin",
- "sha256": "e3242f12fa2fc0db4623f4c88d2302bbba255f9cb50537f55c8f4267958b0659",
- "marime": 7053240,
+ "versiune": "0.1.17",
+ "descriere": "Recuperare raspuns SIPE, referinte persistente si sapte scenarii de coada simulate; manual actualizat.",
+ "pachet": "pachete/0.1.17.bin",
+ "sha256": "f18a5b54ccc07aaece0f9dd99442d5a81e31b5552596aa2da9f69f5a96447110",
+ "marime": 7055121,
  "catre": "toti",
- "data": "2026-12-27 19:50",
+ "data": "2026-12-27 20:10",
  "program": "VENDO PHARMA",
- "semnatura": "3ADICCmrlCuN6L94oYpUYsiHhMnSDY0sgc+btvM5l4i8CpZXDewUJ5/reY4yTqHZNoH8LeyodXhChmQ6SXSiCw=="
+ "semnatura": "FTWYV2JLFGfA6dqRWr9gReifAwgN+wilicwmwPJbp7dwcIppC9/Gf3j81UqpumwHNwSFc5JC7cbs5FChxLZHCA=="
 }
