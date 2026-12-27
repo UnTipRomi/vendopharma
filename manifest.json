@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.9",
- "descriere": "Verificare asigurat prin SIUI (F4), consultarea retetei in SIPE, recuperarea cererilor CNAS lipsa. Avertizari la lipsa conexiunii. Trimiterea retetelor si decontarea raman in lucru. Versiune de test cu integrare online de validat.",
- "pachet": "pachete/0.1.9.bin",
- "sha256": "6d962d98403945268c85c472b3f377f0512739166d9364f8049e06fded6af026",
- "marime": 7024985,
+ "versiune": "0.1.10",
+ "descriere": "Situatia retetelor SIPE pe contract, perioada si punct de lucru, comparatie orientativa cu bonurile locale, stari si referinte de facturare. Manual actualizat pentru SIUI, SIPE si Lista case. Versiune de test; trimiterea retetelor si decontarea in lucru.",
+ "pachet": "pachete/0.1.10.bin",
+ "sha256": "07b635797d991272db944fa2955478f068bde3c6f19923432c7c29620626695d",
+ "marime": 7028250,
  "catre": "toti",
- "data": "2026-12-27 15:11",
+ "data": "2026-12-27 15:19",
  "program": "VENDO PHARMA",
- "semnatura": "oZhrqEVIsgEKQp7BMP5N9F1OZpUpBJWH3vhK0670giV5xKiCA9jg4a3Md6aP8u0istWsoYAVtbsvPlYwqikCDA=="
+ "semnatura": "icdCZuCf6tsyp7Y1B/ZMau7iiClBV2cvZo8YIG/Ydp+83rNkX1HmVjlmRx9cPBC4cS3Cv4340643gOXQG6WICA=="
 }
