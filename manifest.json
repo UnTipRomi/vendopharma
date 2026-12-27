@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.14",
- "descriere": "Proba semnare CMS SIPE cu certificat RSA configurat si verificare criptografica locala; manual actualizat.",
- "pachet": "pachete/0.1.14.bin",
- "sha256": "9a7308c65a74bcefc242bc1833040ebed33c744c8e8e3f1d647e8cbe2e273c0e",
- "marime": 7049021,
+ "versiune": "0.1.15",
+ "descriere": "Atribute card CEAS pe XML SIPE pentru pacient si imputernicit, control predare, avertismente si manual actualizat.",
+ "pachet": "pachete/0.1.15.bin",
+ "sha256": "f9f655487c34a3ea17c6e0aed2fef3f39136378d485d188e944e08cf0b6b765e",
+ "marime": 7050158,
  "catre": "toti",
- "data": "2026-12-27 19:14",
+ "data": "2026-12-27 19:26",
  "program": "VENDO PHARMA",
- "semnatura": "549k7H0X7e+qSz6MGbuB5Htz7Hw6/prxHusgNKCOrfJl3byzck+ejenSpyLcIKPBmBR4K62VWa7da0119RB3Dw=="
+ "semnatura": "XIdyjh6304sYkKnUFNx6YzL0FfeC/1k15BbaACg4rmgTNJ5COIFk3sBXcH3+TmcMrzqUbRVoMzxRGjZMwy9yBA=="
 }
