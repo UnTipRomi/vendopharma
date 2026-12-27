@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.23",
- "descriere": "Centralizator SER local pe CIM si lot, stoc si miscari zilnice, avertismente si manual actualizat.",
- "pachet": "pachete/0.1.23.bin",
- "sha256": "763f3a90dfa8d5c73706f58609986bf015ada9d65b6199e3fff9a5f552b696ea",
- "marime": 7086397,
+ "versiune": "0.1.24",
+ "descriere": "Simulare SER 1.18.1, validare XML locala, miscari si raspunsuri fictive. Manual actualizat.",
+ "pachet": "pachete/0.1.24.bin",
+ "sha256": "ebbe0205750a4495429bb8b6bd5128afd63e9fe4f39dd5931d35ee52f583d455",
+ "marime": 7092295,
  "catre": "toti",
- "data": "2026-12-28 00:14",
+ "data": "2026-12-28 00:27",
  "program": "VENDO PHARMA",
- "semnatura": "L/b18hGJfsFoj7Q9nrIez0+6R7DAxRr8cziCt+i72mccmk1iynw/7Qiv90KTTAOBckpFsH4mU0cSsshr4A2/Aw=="
+ "semnatura": "6xAtM0zBspdTnCvgqc3oYcOvZZOjUd2+5rIvlGETkkvI1lt6J/D+SsfnccurLmvtl+BVm0G0OzwaQ+xhonzaAg=="
 }
