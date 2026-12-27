@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.13",
- "descriere": "Proba XML SIPE pentru prima eliberare integrala, partiala, fractionata si partial-fractionata, zile de tratament eliberate pentru transe lunare cronice. Document nesemnat si netransmis, ramane validarea in mediul oficial. Manual actualizat.",
- "pachet": "pachete/0.1.13.bin",
- "sha256": "7c2507e44659fb1c8226dad856bb3cd3cdd4df0e49cee0a183af4c703af7550c",
- "marime": 7047096,
+ "versiune": "0.1.14",
+ "descriere": "Proba semnare CMS SIPE cu certificat RSA configurat si verificare criptografica locala; manual actualizat.",
+ "pachet": "pachete/0.1.14.bin",
+ "sha256": "9a7308c65a74bcefc242bc1833040ebed33c744c8e8e3f1d647e8cbe2e273c0e",
+ "marime": 7049021,
  "catre": "toti",
- "data": "2026-12-27 19:08",
+ "data": "2026-12-27 19:14",
  "program": "VENDO PHARMA",
- "semnatura": "86vtY7imtc8XecPY0h9f+NJwWf2XyYdfkL1sfXltmIqcBAgaSNBzih52KsXntzDkmTz2LAlihNQ3anG+ofVHCQ=="
+ "semnatura": "549k7H0X7e+qSz6MGbuB5Htz7Hw6/prxHusgNKCOrfJl3byzck+ejenSpyLcIKPBmBR4K62VWa7da0119RB3Dw=="
 }
