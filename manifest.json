@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.21",
- "descriere": "Evidenta OSMR locala, identificator GS1 DataMatrix si prima eliberare din cutie; manual actualizat.",
- "pachet": "pachete/0.1.21.bin",
- "sha256": "f225c14aa73b6b9761b0e3e7124b8d1b8c600282937a1ff1e26a28df6e1fd806",
- "marime": 7079033,
+ "versiune": "0.1.22",
+ "descriere": "OSMR ambalaje intregi pe bon si simulare G110/G120/G121; 13 scenarii fictive, manual actualizat.",
+ "pachet": "pachete/0.1.22.bin",
+ "sha256": "75b1ba60234e169dcbeb298e065bc0f6645a13fcce2812e65228069e14aa9253",
+ "marime": 7082888,
  "catre": "toti",
- "data": "2026-12-27 21:14",
+ "data": "2026-12-27 21:30",
  "program": "VENDO PHARMA",
- "semnatura": "5+2R8BZhl9m3a2OZ2ugXxGricO9u8P82wBba2vsxBzBEFYWE1yGGnAgy6jyK1ccF1JkmlPCy0bb2FlKA2i1nAQ=="
+ "semnatura": "DAm4g+FjDJkEkhXBn5mrfI846Xd67Rkyxnxms+SbKAGGVQ3j9nLXsA0nNskY6TKWLZ7i9QmYrBnU2o388nuYBw=="
 }
