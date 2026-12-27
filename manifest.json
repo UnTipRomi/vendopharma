@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.22",
- "descriere": "OSMR ambalaje intregi pe bon si simulare G110/G120/G121; 13 scenarii fictive, manual actualizat.",
- "pachet": "pachete/0.1.22.bin",
- "sha256": "75b1ba60234e169dcbeb298e065bc0f6645a13fcce2812e65228069e14aa9253",
- "marime": 7082888,
+ "versiune": "0.1.23",
+ "descriere": "Centralizator SER local pe CIM si lot, stoc si miscari zilnice, avertismente si manual actualizat.",
+ "pachet": "pachete/0.1.23.bin",
+ "sha256": "763f3a90dfa8d5c73706f58609986bf015ada9d65b6199e3fff9a5f552b696ea",
+ "marime": 7086397,
  "catre": "toti",
- "data": "2026-12-27 21:30",
+ "data": "2026-12-28 00:14",
  "program": "VENDO PHARMA",
- "semnatura": "DAm4g+FjDJkEkhXBn5mrfI846Xd67Rkyxnxms+SbKAGGVQ3j9nLXsA0nNskY6TKWLZ7i9QmYrBnU2o388nuYBw=="
+ "semnatura": "L/b18hGJfsFoj7Q9nrIez0+6R7DAxRr8cziCt+i72mccmk1iynw/7Qiv90KTTAOBckpFsH4mU0cSsshr4A2/Aw=="
 }
