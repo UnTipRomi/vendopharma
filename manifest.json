@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.12",
- "descriere": "Proba XML SIPE: consultare centrala, reconciliere cu bonul fiscal, generare in memorie si validare PharmacyDrugsPERequest cu schema oficiala. Profil initial FRM online integral, un bon, ambalaje intregi. Document nesemnat si netransmis. Manual actualizat.",
- "pachet": "pachete/0.1.12.bin",
- "sha256": "85944f0380c0f21f12bb80f2d5560be99b85b8dbf1616deabcf07ed825a8e2f8",
- "marime": 7045899,
+ "versiune": "0.1.13",
+ "descriere": "Proba XML SIPE pentru prima eliberare integrala, partiala, fractionata si partial-fractionata, zile de tratament eliberate pentru transe lunare cronice. Document nesemnat si netransmis, ramane validarea in mediul oficial. Manual actualizat.",
+ "pachet": "pachete/0.1.13.bin",
+ "sha256": "7c2507e44659fb1c8226dad856bb3cd3cdd4df0e49cee0a183af4c703af7550c",
+ "marime": 7047096,
  "catre": "toti",
- "data": "2026-12-27 15:33",
+ "data": "2026-12-27 19:08",
  "program": "VENDO PHARMA",
- "semnatura": "CFRbk/0FM0Cu2pws5zASkGtJCjl98HA0/QImIxn8cujGemwC0Hp6Vw7buLC7HjJ2x3dlYohqe3MPUPEDZKMxDw=="
+ "semnatura": "86vtY7imtc8XecPY0h9f+NJwWf2XyYdfkL1sfXltmIqcBAgaSNBzih52KsXntzDkmTz2LAlihNQ3anG+ofVHCQ=="
 }
