@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.11",
- "descriere": "Pregatire raportare CNAS pe bon, date criptate ale pacientului de pe reteta, lista campurilor lipsa, predare refacuta la schimbarea retetei, avertizari fara oprirea bonului, manual actualizat. Trimiterea si validarea oficiala SIPE raman in lucru.",
- "pachet": "pachete/0.1.11.bin",
- "sha256": "6d41611b6c6f27056973c850821c838e8b07f129820198f85b02ac2efd69bb16",
- "marime": 7030867,
+ "versiune": "0.1.12",
+ "descriere": "Proba XML SIPE: consultare centrala, reconciliere cu bonul fiscal, generare in memorie si validare PharmacyDrugsPERequest cu schema oficiala. Profil initial FRM online integral, un bon, ambalaje intregi. Document nesemnat si netransmis. Manual actualizat.",
+ "pachet": "pachete/0.1.12.bin",
+ "sha256": "85944f0380c0f21f12bb80f2d5560be99b85b8dbf1616deabcf07ed825a8e2f8",
+ "marime": 7045899,
  "catre": "toti",
- "data": "2026-12-27 15:24",
+ "data": "2026-12-27 15:33",
  "program": "VENDO PHARMA",
- "semnatura": "Fm0Y2rnrURSiiICvCjYZN27SONL/C9Aj68fE5iekgtAs6MwlZHLZq/UCItZOR6JIiN/yv043oaJFtIMQwmuoAQ=="
+ "semnatura": "CFRbk/0FM0Cu2pws5zASkGtJCjl98HA0/QImIxn8cujGemwC0Hp6Vw7buLC7HjJ2x3dlYohqe3MPUPEDZKMxDw=="
 }
