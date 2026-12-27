@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.19",
- "descriere": "Proba raportare lunara CNAS: asociere factura si ordine borderou, reconfirmare SIPE si FARME. Zece scenarii fictive, manual actualizat.",
- "pachet": "pachete/0.1.19.bin",
- "sha256": "29616e46c5af76d468fce7e55096c220611328dcb998e10d3d7b725ddc783a20",
- "marime": 7066121,
+ "versiune": "0.1.20",
+ "descriere": "Proba aviz si factura electronica SIUI, control ZIP/XSD, reconciliere financiara si 14 scenarii fictive; manual actualizat.",
+ "pachet": "pachete/0.1.20.bin",
+ "sha256": "f4b60ca3b2c9358854f58a91fce440efbde6148a195f56bea4ae11ac9c13d51f",
+ "marime": 7074326,
  "catre": "toti",
- "data": "2026-12-27 20:37",
+ "data": "2026-12-27 21:05",
  "program": "VENDO PHARMA",
- "semnatura": "4O1NF8OPl75bVqGeQVloinMh7FrIqLRw3ocd3PJwQt7K5bPQAQkbxmfPwgu2P5Ju5rMtrIl3pSuXBdMklexBAA=="
+ "semnatura": "J676UOFbnyUQMTNDQOJ1rV8ojZ1rA2yeojll9uf7jOgZ6u+6iRWSDqslesDSOCKqFr+60XdFcpMFQKEHoB0uAA=="
 }
