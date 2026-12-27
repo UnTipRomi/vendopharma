@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.18",
- "descriere": "Borderouri CNAS, centralizator lunar local si contextul raportarii, control valori si referinte, manual actualizat.",
- "pachet": "pachete/0.1.18.bin",
- "sha256": "9cd243aa6d3e85b28469c23e96541519882f1d2498b1f3c13b9bf471fb3d0e17",
- "marime": 7058030,
+ "versiune": "0.1.19",
+ "descriere": "Proba raportare lunara CNAS: asociere factura si ordine borderou, reconfirmare SIPE si FARME. Zece scenarii fictive, manual actualizat.",
+ "pachet": "pachete/0.1.19.bin",
+ "sha256": "29616e46c5af76d468fce7e55096c220611328dcb998e10d3d7b725ddc783a20",
+ "marime": 7066121,
  "catre": "toti",
- "data": "2026-12-27 20:27",
+ "data": "2026-12-27 20:37",
  "program": "VENDO PHARMA",
- "semnatura": "LpD+TY4FCaf2OTL6/neVW33onSu+61uNASFvnzlrvFkH9vtuHu+62jfx0CUgGnAJ8HGbG81ifI7fPIdlM+tvCg=="
+ "semnatura": "4O1NF8OPl75bVqGeQVloinMh7FrIqLRw3ocd3PJwQt7K5bPQAQkbxmfPwgu2P5Ju5rMtrIl3pSuXBdMklexBAA=="
 }
