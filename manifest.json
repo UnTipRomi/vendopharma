@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.10",
- "descriere": "Situatia retetelor SIPE pe contract, perioada si punct de lucru, comparatie orientativa cu bonurile locale, stari si referinte de facturare. Manual actualizat pentru SIUI, SIPE si Lista case. Versiune de test; trimiterea retetelor si decontarea in lucru.",
- "pachet": "pachete/0.1.10.bin",
- "sha256": "07b635797d991272db944fa2955478f068bde3c6f19923432c7c29620626695d",
- "marime": 7028250,
+ "versiune": "0.1.11",
+ "descriere": "Pregatire raportare CNAS pe bon, date criptate ale pacientului de pe reteta, lista campurilor lipsa, predare refacuta la schimbarea retetei, avertizari fara oprirea bonului, manual actualizat. Trimiterea si validarea oficiala SIPE raman in lucru.",
+ "pachet": "pachete/0.1.11.bin",
+ "sha256": "6d41611b6c6f27056973c850821c838e8b07f129820198f85b02ac2efd69bb16",
+ "marime": 7030867,
  "catre": "toti",
- "data": "2026-12-27 15:19",
+ "data": "2026-12-27 15:24",
  "program": "VENDO PHARMA",
- "semnatura": "icdCZuCf6tsyp7Y1B/ZMau7iiClBV2cvZo8YIG/Ydp+83rNkX1HmVjlmRx9cPBC4cS3Cv4340643gOXQG6WICA=="
+ "semnatura": "Fm0Y2rnrURSiiICvCjYZN27SONL/C9Aj68fE5iekgtAs6MwlZHLZq/UCItZOR6JIiN/yv043oaJFtIMQwmuoAQ=="
 }
