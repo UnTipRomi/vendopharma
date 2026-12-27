@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.8",
- "descriere": "Rapoarte noi, caiet de lipsuri, Card Sanatate, termenele retetelor, vanzarea pe bucati cu sau fara OSMR, echivalarea la receptie, lucrul in retea. Tab II si Tab III se bifeaza dupa codul CIM; compensarea tine cont de programele nationale. Date personale (GDPR) in Setari. Manual actualizat.",
- "pachet": "pachete/0.1.8.bin",
- "sha256": "2f7f5d45af12f9f19a21a9a773b78de3ca8bdbec93a75ee2e42c9a42cc0d1c24",
- "marime": 7019292,
+ "versiune": "0.1.9",
+ "descriere": "Verificare asigurat prin SIUI (F4), consultarea retetei in SIPE, recuperarea cererilor CNAS lipsa. Avertizari la lipsa conexiunii. Trimiterea retetelor si decontarea raman in lucru. Versiune de test cu integrare online de validat.",
+ "pachet": "pachete/0.1.9.bin",
+ "sha256": "6d962d98403945268c85c472b3f377f0512739166d9364f8049e06fded6af026",
+ "marime": 7024985,
  "catre": "toti",
- "data": "2026-12-27 13:43",
+ "data": "2026-12-27 15:11",
  "program": "VENDO PHARMA",
- "semnatura": "L+OPqZk7HRPhYWCAnlH3YIr2xTK5XW0obp98LP30Rz4J/cZSQLVObCfy3R0jWMPGS8Z+kTrJFuLy9pgR5IyfBA=="
+ "semnatura": "oZhrqEVIsgEKQp7BMP5N9F1OZpUpBJWH3vhK0670giV5xKiCA9jg4a3Md6aP8u0istWsoYAVtbsvPlYwqikCDA=="
 }
