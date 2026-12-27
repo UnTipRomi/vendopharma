@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.17",
- "descriere": "Recuperare raspuns SIPE, referinte persistente si sapte scenarii de coada simulate; manual actualizat.",
- "pachet": "pachete/0.1.17.bin",
- "sha256": "f18a5b54ccc07aaece0f9dd99442d5a81e31b5552596aa2da9f69f5a96447110",
- "marime": 7055121,
+ "versiune": "0.1.18",
+ "descriere": "Borderouri CNAS, centralizator lunar local si contextul raportarii, control valori si referinte, manual actualizat.",
+ "pachet": "pachete/0.1.18.bin",
+ "sha256": "9cd243aa6d3e85b28469c23e96541519882f1d2498b1f3c13b9bf471fb3d0e17",
+ "marime": 7058030,
  "catre": "toti",
- "data": "2026-12-27 20:10",
+ "data": "2026-12-27 20:27",
  "program": "VENDO PHARMA",
- "semnatura": "FTWYV2JLFGfA6dqRWr9gReifAwgN+wilicwmwPJbp7dwcIppC9/Gf3j81UqpumwHNwSFc5JC7cbs5FChxLZHCA=="
+ "semnatura": "LpD+TY4FCaf2OTL6/neVW33onSu+61uNASFvnzlrvFkH9vtuHu+62jfx0CUgGnAJ8HGbG81ifI7fPIdlM+tvCg=="
 }
