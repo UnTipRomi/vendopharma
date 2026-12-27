@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.7",
- "descriere": "Bon cu reteta compensata, nomenclatorul CNAS lunar, retete Tab II, Tab III si antibiotice, scanarea retetei electronice, Lista case; ferestrele nu mai raman una in spatele alteia.",
- "pachet": "pachete/0.1.7.bin",
- "sha256": "b4b332cad75e5604f9f23a21a7c4404c8bb4425f141e4b42d49e909430eaa88c",
- "marime": 3126080,
+ "versiune": "0.1.8",
+ "descriere": "Rapoarte noi, caiet de lipsuri, Card Sanatate, termenele retetelor, vanzarea pe bucati cu sau fara OSMR, echivalarea la receptie, lucrul in retea. Tab II si Tab III se bifeaza dupa codul CIM; compensarea tine cont de programele nationale. Date personale (GDPR) in Setari. Manual actualizat.",
+ "pachet": "pachete/0.1.8.bin",
+ "sha256": "2f7f5d45af12f9f19a21a9a773b78de3ca8bdbec93a75ee2e42c9a42cc0d1c24",
+ "marime": 7019292,
  "catre": "toti",
- "data": "2026-12-27 02:34",
+ "data": "2026-12-27 13:43",
  "program": "VENDO PHARMA",
- "semnatura": "Vp/BfldZ3cKn58AFy7fnWwsgep/fUq8uVK5QFbKb1HOplkhixLemzA+GKbYn+PPsjMgshtzizoym/aLgmAZsDA=="
+ "semnatura": "L+OPqZk7HRPhYWCAnlH3YIr2xTK5XW0obp98LP30Rz4J/cZSQLVObCfy3R0jWMPGS8Z+kTrJFuLy9pgR5IyfBA=="
 }
