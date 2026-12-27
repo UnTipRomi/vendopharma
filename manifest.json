@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.15",
- "descriere": "Atribute card CEAS pe XML SIPE pentru pacient si imputernicit, control predare, avertismente si manual actualizat.",
- "pachet": "pachete/0.1.15.bin",
- "sha256": "f9f655487c34a3ea17c6e0aed2fef3f39136378d485d188e944e08cf0b6b765e",
- "marime": 7050158,
+ "versiune": "0.1.16",
+ "descriere": "Simulare raspuns SIPE si reconciliere pe pozitii cu date fictive, sapte scenarii si manual actualizat.",
+ "pachet": "pachete/0.1.16.bin",
+ "sha256": "e3242f12fa2fc0db4623f4c88d2302bbba255f9cb50537f55c8f4267958b0659",
+ "marime": 7053240,
  "catre": "toti",
- "data": "2026-12-27 19:26",
+ "data": "2026-12-27 19:50",
  "program": "VENDO PHARMA",
- "semnatura": "XIdyjh6304sYkKnUFNx6YzL0FfeC/1k15BbaACg4rmgTNJ5COIFk3sBXcH3+TmcMrzqUbRVoMzxRGjZMwy9yBA=="
+ "semnatura": "3ADICCmrlCuN6L94oYpUYsiHhMnSDY0sgc+btvM5l4i8CpZXDewUJ5/reY4yTqHZNoH8LeyodXhChmQ6SXSiCw=="
 }
