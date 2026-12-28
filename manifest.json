@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.24",
- "descriere": "Simulare SER 1.18.1, validare XML locala, miscari si raspunsuri fictive. Manual actualizat.",
- "pachet": "pachete/0.1.24.bin",
- "sha256": "ebbe0205750a4495429bb8b6bd5128afd63e9fe4f39dd5931d35ee52f583d455",
- "marime": 7092295,
+ "versiune": "0.1.25",
+ "descriere": "SER: eliberari individuale antibiotice si antifungice, 15 scenarii noi si control agregat registru AB. Manual actualizat.",
+ "pachet": "pachete/0.1.25.bin",
+ "sha256": "510713f2ca7f66305fc16bb2c9ce958315239070e65ca35ac50e7fcf7826bca3",
+ "marime": 7095101,
  "catre": "toti",
- "data": "2026-12-28 00:27",
+ "data": "2026-12-28 06:34",
  "program": "VENDO PHARMA",
- "semnatura": "6xAtM0zBspdTnCvgqc3oYcOvZZOjUd2+5rIvlGETkkvI1lt6J/D+SsfnccurLmvtl+BVm0G0OzwaQ+xhonzaAg=="
+ "semnatura": "TNQq3+uF3VD9tPCTU0rkh+WLwE2O+666LChYAhv5X/EmWw2PrUXYCBqirxLdRXtq1k4qXgYQQfs6/xXiG+0nCw=="
 }
