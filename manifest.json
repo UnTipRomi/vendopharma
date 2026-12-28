@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.38",
- "descriere": "SER: pregatire RPC/SOAP conform WSDL, consultare ultima data, simulare raspunsuri si reconciliere. Manual actualizat.",
- "pachet": "pachete/0.1.38.bin",
- "sha256": "ed6a0b3ef844b352101897addecaeddc957e98aaf55ac89f862f1b79a9360ca8",
- "marime": 7125333,
+ "versiune": "0.1.39",
+ "descriere": "SER: evidenta locala a probelor, revizii, protectie continut si simularea cozii dupa repornire. Manual actualizat.",
+ "pachet": "pachete/0.1.39.bin",
+ "sha256": "70fbcfc95530d02cf62a55c048a17a1b2e3202fb655cc23b1f44b22e81e4b211",
+ "marime": 7129402,
  "catre": "toti",
- "data": "2026-12-28 11:55",
+ "data": "2026-12-28 12:03",
  "program": "VENDO PHARMA",
- "semnatura": "qO1Cx1DQEXmZV2h2oe8pXKJKBy8DiZ2/l0SheNn1oXyQRwnExMr5TGBWttccvE8S3152B0iUOHXu5cLDp6uUAg=="
+ "semnatura": "q8qC8PoidPXsqwk1ylyzwqWrJCbF8L12/wY+LcstlIQgGPnimFiBAjU9yjEGOtPejdNbLCzh2QcnOeTVbWzyDg=="
 }
