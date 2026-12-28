@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.25",
- "descriere": "SER: eliberari individuale antibiotice si antifungice, 15 scenarii noi si control agregat registru AB. Manual actualizat.",
- "pachet": "pachete/0.1.25.bin",
- "sha256": "510713f2ca7f66305fc16bb2c9ce958315239070e65ca35ac50e7fcf7826bca3",
- "marime": 7095101,
+ "versiune": "0.1.26",
+ "descriere": "Nomenclatoare SER: validare XML offline CANAMED, tari, sucursale, comparatie CIM si punct de lucru. Manual actualizat.",
+ "pachet": "pachete/0.1.26.bin",
+ "sha256": "09f8f58b21885e85fdf62c0a97c606bc3927e78223323eaba5a41e80d2b0b1b6",
+ "marime": 7100287,
  "catre": "toti",
- "data": "2026-12-28 06:34",
+ "data": "2026-12-28 07:52",
  "program": "VENDO PHARMA",
- "semnatura": "TNQq3+uF3VD9tPCTU0rkh+WLwE2O+666LChYAhv5X/EmWw2PrUXYCBqirxLdRXtq1k4qXgYQQfs6/xXiG+0nCw=="
+ "semnatura": "ger3cC8XaRmfAltWkOwpOjL54rmDvSbpJFMX32PsGzCzt60mGYa5bpddnFxsCu5VuKss1J+IADseEbIWxD/gBA=="
 }
