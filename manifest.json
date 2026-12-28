@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.50",
- "descriere": "SER: proba AB cu prescriptie straina si unitate medicala, CUI si referinte individuale confirmate. Manual actualizat.",
- "pachet": "pachete/0.1.50.bin",
- "sha256": "0f8431f3177712f1b084610a34530b1adfb01ac9320ff6c9fed4e6b3cd325fee",
- "marime": 7156919,
+ "versiune": "0.1.51",
+ "descriere": "SER: proba transport revizie, adaptor HTTPS si coada productie cu transmisie dezactivata; teste locale si sintetice. Manual actualizat.",
+ "pachet": "pachete/0.1.51.bin",
+ "sha256": "f2284fdbcc33c6309a999af9610743be06ece41b9fbd7f3b78cf2d5d86613f6c",
+ "marime": 7159900,
  "catre": "toti",
- "data": "2026-12-28 23:20",
+ "data": "2026-12-28 23:28",
  "program": "VENDO PHARMA",
- "semnatura": "QEt2P9mHbawDMOup/U69x4MORmXfvd+LfNfaexAxnJkPtBiBGLSr3Hm9683WIpW4astAqdDwAperfh0yRB2fAQ=="
+ "semnatura": "0iwoWoX4vP9YEk4gIQlf5YOgSGWeMsbMUBs9qzDWxeoUOdorrg7KXOX4JuJz3cYxKUZGTok10lKWO6pN5xFMCw=="
 }
