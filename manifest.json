@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.28",
- "descriere": "SER: conversie istorica UT pe document si lot, desfacere interna neutra, avertismente la neconcordante. Manual actualizat.",
- "pachet": "pachete/0.1.28.bin",
- "sha256": "be599ecbc13331d94a1806c126edb4e5b43063470ad3400ab9fbdd78e8f4daee",
- "marime": 7103775,
+ "versiune": "0.1.29",
+ "descriere": "SER: proba XML offline din documente salvate, achizitii, bonuri si inventar, control integral stoc. Manual actualizat.",
+ "pachet": "pachete/0.1.29.bin",
+ "sha256": "c1786dd443cdd8b191637b9cdc25c0730ae5bffadbcecf2de0c896a01b0f52ea",
+ "marime": 7107262,
  "catre": "toti",
- "data": "2026-12-28 08:43",
+ "data": "2026-12-28 08:48",
  "program": "VENDO PHARMA",
- "semnatura": "BfnbUjn+vQH0IJ93ZHY4cSTHITrAuCNscGJiIRDw6tT03/yikhU9H7RFmN1Nz4WMXYrAv9nETN5MR9YxzGb3DA=="
+ "semnatura": "ppo5C6mkiI5pozh3uf2xuvLJ5ASvpl0QnLmaFWyPwr68qpBU/UeuqSniQnOoA9bvxuZpWBsC6WXrGVyqlN2IDA=="
 }
