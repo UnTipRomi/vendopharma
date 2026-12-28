@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.29",
- "descriere": "SER: proba XML offline din documente salvate, achizitii, bonuri si inventar, control integral stoc. Manual actualizat.",
- "pachet": "pachete/0.1.29.bin",
- "sha256": "c1786dd443cdd8b191637b9cdc25c0730ae5bffadbcecf2de0c896a01b0f52ea",
- "marime": 7107262,
+ "versiune": "0.1.30",
+ "descriere": "SER: origine prescriptie, tip act beneficiar si proba XML individuala AB din registrul local. Manual actualizat.",
+ "pachet": "pachete/0.1.30.bin",
+ "sha256": "80d17cb43f98ca7fbfd1ae8eddc2c8d50099c95983ac6cf0bf6550e707e9cd70",
+ "marime": 7109097,
  "catre": "toti",
- "data": "2026-12-28 08:48",
+ "data": "2026-12-28 08:55",
  "program": "VENDO PHARMA",
- "semnatura": "ppo5C6mkiI5pozh3uf2xuvLJ5ASvpl0QnLmaFWyPwr68qpBU/UeuqSniQnOoA9bvxuZpWBsC6WXrGVyqlN2IDA=="
+ "semnatura": "0TxRbB1xxUFNzyudNH4X9adyoY10WNv+V7T6io2Ev9xL07/NmLWS1jzLolbZyPG4A3RfwhVm5eGA80v7SR/MAQ=="
 }
