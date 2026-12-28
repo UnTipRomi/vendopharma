@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.27",
- "descriere": "SER: miscari pe document si lot, referinte furnizor, incadrare propusa, verificarea cantitatilor UT. Manual actualizat.",
- "pachet": "pachete/0.1.27.bin",
- "sha256": "ca846f066638ee94286353effddda0b9fc639af96ae197f048a1d302cc7f1f0d",
- "marime": 7102482,
+ "versiune": "0.1.28",
+ "descriere": "SER: conversie istorica UT pe document si lot, desfacere interna neutra, avertismente la neconcordante. Manual actualizat.",
+ "pachet": "pachete/0.1.28.bin",
+ "sha256": "be599ecbc13331d94a1806c126edb4e5b43063470ad3400ab9fbdd78e8f4daee",
+ "marime": 7103775,
  "catre": "toti",
- "data": "2026-12-28 08:24",
+ "data": "2026-12-28 08:43",
  "program": "VENDO PHARMA",
- "semnatura": "a1w4BVDVzbkUBO388wRO31LuMiZszFRNXLBFSLj6Y37/wLFMT0ln7NKIfbVivIqsbkF78XYXV1DFg8483crJAQ=="
+ "semnatura": "BfnbUjn+vQH0IJ93ZHY4cSTHITrAuCNscGJiIRDw6tT03/yikhU9H7RFmN1Nz4WMXYrAv9nETN5MR9YxzGb3DA=="
 }
