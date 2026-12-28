@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.49",
- "descriere": "SER: eliberari AB pe factura/aviz direct catre pacient, prescriptie sau declaratie, reconciliere si raport individual. Manual actualizat.",
- "pachet": "pachete/0.1.49.bin",
- "sha256": "62430e9c8ded30af2fba686a55f0a869c8ed162861b216e71778ccfbeb790f97",
- "marime": 7156203,
+ "versiune": "0.1.50",
+ "descriere": "SER: proba AB cu prescriptie straina si unitate medicala, CUI si referinte individuale confirmate. Manual actualizat.",
+ "pachet": "pachete/0.1.50.bin",
+ "sha256": "0f8431f3177712f1b084610a34530b1adfb01ac9320ff6c9fed4e6b3cd325fee",
+ "marime": 7156919,
  "catre": "toti",
- "data": "2026-12-28 23:17",
+ "data": "2026-12-28 23:20",
  "program": "VENDO PHARMA",
- "semnatura": "xtiMDc9jo9m6pRuJ3G+3f9hg6RIxeG1LHaBAP86HkMkyM9lT0yw9f8OE87F7s8Ms/JNuRnZaEKmUGLfE7pKJCg=="
+ "semnatura": "QEt2P9mHbawDMOup/U69x4MORmXfvd+LfNfaexAxnJkPtBiBGLSr3Hm9683WIpW4astAqdDwAperfh0yRB2fAQ=="
 }
