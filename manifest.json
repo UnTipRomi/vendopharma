@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.34",
- "descriere": "SER: beneficiar apartinator protejat pe eliberare AB, corectura registru si control GDPR. Manual actualizat.",
- "pachet": "pachete/0.1.34.bin",
- "sha256": "b654d49acca7841c4c2042ae43d74d13d2c84d5da274f096fed2cf2489fd8793",
- "marime": 7118868,
+ "versiune": "0.1.35",
+ "descriere": "SER: controlul offline al transferurilor Gateway pe aviz/NIR, lot, UM, expirare si cantitati. Manual actualizat.",
+ "pachet": "pachete/0.1.35.bin",
+ "sha256": "6c86428573095d3e6d77514f5bdd274f17a882b0c9ed3fa3b3814db50bfba0f8",
+ "marime": 7120351,
  "catre": "toti",
- "data": "2026-12-28 09:19",
+ "data": "2026-12-28 11:39",
  "program": "VENDO PHARMA",
- "semnatura": "Mh8vR2yz1AfceVAlFXfYhGeZS9IbST18bYUlwdExOxFdGCBka2N5M2G6O6ic+Or6aPdFK3hW0kHZJwOoGAbDCQ=="
+ "semnatura": "jVbqfAV1pd3NTp5+L67EC+BjotNYrhv+Yl/zZUg56+cpyMQaTMvkdnVu1m/XThVhLmFsgHlO+/NUENectUCgBw=="
 }
