@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.40",
- "descriere": "SER: configurare certificat Windows pe firma si mediu, proba locala cheie RSA/ECC si pregatire cerere HTTPS/SOAP. Manual actualizat.",
- "pachet": "pachete/0.1.40.bin",
- "sha256": "d63f5a03fc35a876d7477f24ac952fe632e642ef314ce102f41ce00402370ed0",
- "marime": 7134934,
+ "versiune": "0.1.41",
+ "descriere": "SER: compararea reviziilor, simulator HTTPS local cu certificate sintetice, limita 50 MB si control interval. Manual actualizat.",
+ "pachet": "pachete/0.1.41.bin",
+ "sha256": "80ef4fba9a2eda9a05801ae0523771ad07a9cacbaf17763e7ea64128b6d57671",
+ "marime": 7139971,
  "catre": "toti",
- "data": "2026-12-28 12:16",
+ "data": "2026-12-28 12:34",
  "program": "VENDO PHARMA",
- "semnatura": "94501UbMvJCam9xMBv9XznfcfTaHffw5/YW+Dui+FhXjIP3gP7Kw0QEofS+QJx584oaJayKxOIh5WfwY77ehDA=="
+ "semnatura": "pTAQXAhv9WSyz9STM/3cbdzuoLbvs0psofNY5VkiT7286jwyNxDXKv4N5GaVLQwy0oFLuc53mYAW1SkscQrOBg=="
 }
