@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.39",
- "descriere": "SER: evidenta locala a probelor, revizii, protectie continut si simularea cozii dupa repornire. Manual actualizat.",
- "pachet": "pachete/0.1.39.bin",
- "sha256": "70fbcfc95530d02cf62a55c048a17a1b2e3202fb655cc23b1f44b22e81e4b211",
- "marime": 7129402,
+ "versiune": "0.1.40",
+ "descriere": "SER: configurare certificat Windows pe firma si mediu, proba locala cheie RSA/ECC si pregatire cerere HTTPS/SOAP. Manual actualizat.",
+ "pachet": "pachete/0.1.40.bin",
+ "sha256": "d63f5a03fc35a876d7477f24ac952fe632e642ef314ce102f41ce00402370ed0",
+ "marime": 7134934,
  "catre": "toti",
- "data": "2026-12-28 12:03",
+ "data": "2026-12-28 12:16",
  "program": "VENDO PHARMA",
- "semnatura": "q8qC8PoidPXsqwk1ylyzwqWrJCbF8L12/wY+LcstlIQgGPnimFiBAjU9yjEGOtPejdNbLCzh2QcnOeTVbWzyDg=="
+ "semnatura": "94501UbMvJCam9xMBv9XznfcfTaHffw5/YW+Dui+FhXjIP3gP7Kw0QEofS+QJx584oaJayKxOIh5WfwY77ehDA=="
 }
