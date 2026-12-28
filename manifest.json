@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.31",
- "descriere": "SER: retururi pe factura, gestiuni multiple ale aceluiasi punct, transferuri interne reconciliate. Manual actualizat.",
- "pachet": "pachete/0.1.31.bin",
- "sha256": "034f54236da70a30bf4ebe9d54eeeae77710f8201ccd821278c82cb0ebf75b45",
- "marime": 7110875,
+ "versiune": "0.1.32",
+ "descriere": "SER: confirmare retur pe bon si lot, control transfer intre puncte de lucru. Manual actualizat.",
+ "pachet": "pachete/0.1.32.bin",
+ "sha256": "209edea045912ca74931503b834ad347f02cf6e72d6b69e0f1a22b40b7e85cf3",
+ "marime": 7113799,
  "catre": "toti",
- "data": "2026-12-28 09:00",
+ "data": "2026-12-28 09:05",
  "program": "VENDO PHARMA",
- "semnatura": "hEsA5zVuI4AzQZgVfbJ6z0AARmoyQxikmP1FbxvX/MKpMgTxW+0SEXz/dS0YTV3lktpkt4SF14rWQ3CWJBhSAg=="
+ "semnatura": "urPC0+3svFASkbVJKFlL1wT2MttchX//9DI9pxRoQtWwgM8JmM/qREGvyyPt3w3bX0aFYgn+VeOY9QCdnYXEAA=="
 }
