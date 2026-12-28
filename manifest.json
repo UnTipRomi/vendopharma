@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.44",
- "descriere": "SER: vanzari obisnuite pe factura si aviz, confirmare beneficiar, lot si UT, evitarea dublurilor de stoc. Manual actualizat.",
- "pachet": "pachete/0.1.44.bin",
- "sha256": "022fba6c60023da8693fe76076af3074e71b1de4d056800ca6b985458ad13508",
- "marime": 7148767,
+ "versiune": "0.1.45",
+ "descriere": "SER: beneficiar unitate medicala pentru vanzari non-AB si control diagnostic doza urgenta. Manual actualizat.",
+ "pachet": "pachete/0.1.45.bin",
+ "sha256": "17f15f52444e60c749c21f97992b8876ea3da030ddf7165bd30ab557677e69e2",
+ "marime": 7149207,
  "catre": "toti",
- "data": "2026-12-28 21:57",
+ "data": "2026-12-28 22:28",
  "program": "VENDO PHARMA",
- "semnatura": "+4qeZA+RrDXqvv6xk2PE7tWQFN2KfmnX5fpUeRhOTmJiPyWfOckOedmmPGwTg2EVPIkK2uqvVNowTwWbEVpLCw=="
+ "semnatura": "kPugcu7/c8+p+9CSr8olIS/lMkyWy7CdU0AR+lfv2J86wFv7I2aghTekUmgP1RSNgSZH8E8bmWYT+QXhOk/YCg=="
 }
