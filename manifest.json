@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.41",
- "descriere": "SER: compararea reviziilor, simulator HTTPS local cu certificate sintetice, limita 50 MB si control interval. Manual actualizat.",
- "pachet": "pachete/0.1.41.bin",
- "sha256": "80ef4fba9a2eda9a05801ae0523771ad07a9cacbaf17763e7ea64128b6d57671",
- "marime": 7139971,
+ "versiune": "0.1.42",
+ "descriere": "SER: consultare SOAP/HTTPS simulata a nomenclatoarelor si selectie puncte de lucru din XML pentru CUI-ul farmaciei. Manual actualizat.",
+ "pachet": "pachete/0.1.42.bin",
+ "sha256": "52903c1804461609bb4d950484b74e1eb3d2bdd21991e95c1d49b2801c6e6759",
+ "marime": 7142088,
  "catre": "toti",
- "data": "2026-12-28 12:34",
+ "data": "2026-12-28 12:41",
  "program": "VENDO PHARMA",
- "semnatura": "pTAQXAhv9WSyz9STM/3cbdzuoLbvs0psofNY5VkiT7286jwyNxDXKv4N5GaVLQwy0oFLuc53mYAW1SkscQrOBg=="
+ "semnatura": "CSN+DF2PeUtPc/S+/UztcYEBhKVQeOYEWwKKReTlorWmv7zeaUoWMxRvBUIlA4V1uBofUmnSi3gsGUlH/HWBCg=="
 }
