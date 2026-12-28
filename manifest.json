@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.46",
- "descriere": "SER: control AB pe document cu descarcare efectiva, reconciliere prescriptie/cantitate si diferente CANAMED. Manual actualizat.",
- "pachet": "pachete/0.1.46.bin",
- "sha256": "38c5587839919b332776b8977d399b4d4333f59a037fc1cb67e9108f93ae897d",
- "marime": 7150533,
+ "versiune": "0.1.47",
+ "descriere": "SER: pregatire interval, revizii si reconciliere cu ultima data raportata. Manual actualizat.",
+ "pachet": "pachete/0.1.47.bin",
+ "sha256": "d827f18ba9124b5c05437e6a3c9c54b9527e369e05b2af8e09dc49f48dc54329",
+ "marime": 7153090,
  "catre": "toti",
- "data": "2026-12-28 22:55",
+ "data": "2026-12-28 23:06",
  "program": "VENDO PHARMA",
- "semnatura": "rTypDiqFSAZ+HUwXzUGvmKauEyJ8nxK9/SB8Rit1JpH/XhlqnAQ4Bnt2wf2P3gN5W/Zf7tMb40eAR9NUPfjOAw=="
+ "semnatura": "b+7bG1qLgd2JL/eSmmM+xOaXF8zpvMS3rfCBHawk25medJu3w4sULt78+6Kqddo20/ylmKwkuVPcvYbqzsahDQ=="
 }
