@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.32",
- "descriere": "SER: confirmare retur pe bon si lot, control transfer intre puncte de lucru. Manual actualizat.",
- "pachet": "pachete/0.1.32.bin",
- "sha256": "209edea045912ca74931503b834ad347f02cf6e72d6b69e0f1a22b40b7e85cf3",
- "marime": 7113799,
+ "versiune": "0.1.33",
+ "descriere": "SER: confirmare iesiri expirare/deteriorare/distrugere si retragere catre furnizor. Manual actualizat.",
+ "pachet": "pachete/0.1.33.bin",
+ "sha256": "159328a9865d23eb3fcba5f4faedabbba90c079f95e4f733795d8286761c54bc",
+ "marime": 7115300,
  "catre": "toti",
- "data": "2026-12-28 09:05",
+ "data": "2026-12-28 09:12",
  "program": "VENDO PHARMA",
- "semnatura": "urPC0+3svFASkbVJKFlL1wT2MttchX//9DI9pxRoQtWwgM8JmM/qREGvyyPt3w3bX0aFYgn+VeOY9QCdnYXEAA=="
+ "semnatura": "t0Ho01jOJrD4J+HbVAni8iHpops5i7V3C9P8F+7Ss5Xx/sclzRQLoEQZfr2GjCbe+fQxV6QjJIP5rDEBi41/DA=="
 }
