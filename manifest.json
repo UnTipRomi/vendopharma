@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.45",
- "descriere": "SER: beneficiar unitate medicala pentru vanzari non-AB si control diagnostic doza urgenta. Manual actualizat.",
- "pachet": "pachete/0.1.45.bin",
- "sha256": "17f15f52444e60c749c21f97992b8876ea3da030ddf7165bd30ab557677e69e2",
- "marime": 7149207,
+ "versiune": "0.1.46",
+ "descriere": "SER: control AB pe document cu descarcare efectiva, reconciliere prescriptie/cantitate si diferente CANAMED. Manual actualizat.",
+ "pachet": "pachete/0.1.46.bin",
+ "sha256": "38c5587839919b332776b8977d399b4d4333f59a037fc1cb67e9108f93ae897d",
+ "marime": 7150533,
  "catre": "toti",
- "data": "2026-12-28 22:28",
+ "data": "2026-12-28 22:55",
  "program": "VENDO PHARMA",
- "semnatura": "kPugcu7/c8+p+9CSr8olIS/lMkyWy7CdU0AR+lfv2J86wFv7I2aghTekUmgP1RSNgSZH8E8bmWYT+QXhOk/YCg=="
+ "semnatura": "rTypDiqFSAZ+HUwXzUGvmKauEyJ8nxK9/SB8Rit1JpH/XhlqnAQ4Bnt2wf2P3gN5W/Zf7tMb40eAR9NUPfjOAw=="
 }
