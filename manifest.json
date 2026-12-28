@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.36",
- "descriere": "Corectie stoc: evidenta produselor cu loturi Gateway protejate, avertismente si raport corect al corectiilor. Manual actualizat.",
- "pachet": "pachete/0.1.36.bin",
- "sha256": "853bf53220998c2d8174a298fe6555288bc4d561d8ae9a411c80f30f2b673222",
- "marime": 7120988,
+ "versiune": "0.1.37",
+ "descriere": "SER: achizitie cu aviz, retragere de intrare de la beneficiarul juridic initial, verificare document si lot. Manual actualizat.",
+ "pachet": "pachete/0.1.37.bin",
+ "sha256": "4fb1cbdfc3d1fc9885c45bbd7f5472d4b1031f83e4800e758b53119a0b9d1b77",
+ "marime": 7122034,
  "catre": "toti",
- "data": "2026-12-28 11:44",
+ "data": "2026-12-28 11:50",
  "program": "VENDO PHARMA",
- "semnatura": "4vXQizbszYxeoxl5ggamr65ShERrr6kndrtgGLdewMOcQYdBJvVk19I/1DPUnrVDgOoM8dAoEN2Tca215BXrDA=="
+ "semnatura": "yWpM2GHyAJ2nE7XqIfRqiPNhfWai+TNcwM1R1b0t9zyRl9KHNG3JRfB1SXNsRGfhOz3CYOdVZ7xW+wmffhdiCg=="
 }
