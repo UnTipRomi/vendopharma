@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.47",
- "descriere": "SER: pregatire interval, revizii si reconciliere cu ultima data raportata. Manual actualizat.",
- "pachet": "pachete/0.1.47.bin",
- "sha256": "d827f18ba9124b5c05437e6a3c9c54b9527e369e05b2af8e09dc49f48dc54329",
- "marime": 7153090,
+ "versiune": "0.1.48",
+ "descriere": "SER: flux integral HTTPS local, coada persistenta, recuperare raspuns ambiguu si verificare continut. Manual actualizat.",
+ "pachet": "pachete/0.1.48.bin",
+ "sha256": "f35d66581044d228d268837914c1da751000d12fa92881c9b1fced6528420740",
+ "marime": 7154550,
  "catre": "toti",
- "data": "2026-12-28 23:06",
+ "data": "2026-12-28 23:10",
  "program": "VENDO PHARMA",
- "semnatura": "b+7bG1qLgd2JL/eSmmM+xOaXF8zpvMS3rfCBHawk25medJu3w4sULt78+6Kqddo20/ylmKwkuVPcvYbqzsahDQ=="
+ "semnatura": "p2SwdxH0f05vsHAZ2SrUQeiai70QZqdu4DidLkF3fvXD0gX/ixMPq98gAmsHBNWsBcWkqP7DufENvW/qQqqjAw=="
 }
