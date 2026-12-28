@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.26",
- "descriere": "Nomenclatoare SER: validare XML offline CANAMED, tari, sucursale, comparatie CIM si punct de lucru. Manual actualizat.",
- "pachet": "pachete/0.1.26.bin",
- "sha256": "09f8f58b21885e85fdf62c0a97c606bc3927e78223323eaba5a41e80d2b0b1b6",
- "marime": 7100287,
+ "versiune": "0.1.27",
+ "descriere": "SER: miscari pe document si lot, referinte furnizor, incadrare propusa, verificarea cantitatilor UT. Manual actualizat.",
+ "pachet": "pachete/0.1.27.bin",
+ "sha256": "ca846f066638ee94286353effddda0b9fc639af96ae197f048a1d302cc7f1f0d",
+ "marime": 7102482,
  "catre": "toti",
- "data": "2026-12-28 07:52",
+ "data": "2026-12-28 08:24",
  "program": "VENDO PHARMA",
- "semnatura": "ger3cC8XaRmfAltWkOwpOjL54rmDvSbpJFMX32PsGzCzt60mGYa5bpddnFxsCu5VuKss1J+IADseEbIWxD/gBA=="
+ "semnatura": "a1w4BVDVzbkUBO388wRO31LuMiZszFRNXLBFSLj6Y37/wLFMT0ln7NKIfbVivIqsbkF78XYXV1DFg8483crJAQ=="
 }
