@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.43",
- "descriere": "SER: registru transport medicamente, temperaturi, durate, loturi, revizii si verificare punct opus Gateway. Manual actualizat.",
- "pachet": "pachete/0.1.43.bin",
- "sha256": "52caa35493cc0f5f43690642354010ceadab73a7d7e78cbb1aaf383df5f956c3",
- "marime": 7147655,
+ "versiune": "0.1.44",
+ "descriere": "SER: vanzari obisnuite pe factura si aviz, confirmare beneficiar, lot si UT, evitarea dublurilor de stoc. Manual actualizat.",
+ "pachet": "pachete/0.1.44.bin",
+ "sha256": "022fba6c60023da8693fe76076af3074e71b1de4d056800ca6b985458ad13508",
+ "marime": 7148767,
  "catre": "toti",
- "data": "2026-12-28 12:50",
+ "data": "2026-12-28 21:57",
  "program": "VENDO PHARMA",
- "semnatura": "V3CSQFMuH/PMViq56PjmLaJA7PjodHllGHwwFot4khPYOh4g26z5HHDonn1zXDJliECtgs2sXH/E9+sSjXffBA=="
+ "semnatura": "+4qeZA+RrDXqvv6xk2PE7tWQFN2KfmnX5fpUeRhOTmJiPyWfOckOedmmPGwTg2EVPIkK2uqvVNowTwWbEVpLCw=="
 }
