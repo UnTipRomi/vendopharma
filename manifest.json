@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.48",
- "descriere": "SER: flux integral HTTPS local, coada persistenta, recuperare raspuns ambiguu si verificare continut. Manual actualizat.",
- "pachet": "pachete/0.1.48.bin",
- "sha256": "f35d66581044d228d268837914c1da751000d12fa92881c9b1fced6528420740",
- "marime": 7154550,
+ "versiune": "0.1.49",
+ "descriere": "SER: eliberari AB pe factura/aviz direct catre pacient, prescriptie sau declaratie, reconciliere si raport individual. Manual actualizat.",
+ "pachet": "pachete/0.1.49.bin",
+ "sha256": "62430e9c8ded30af2fba686a55f0a869c8ed162861b216e71778ccfbeb790f97",
+ "marime": 7156203,
  "catre": "toti",
- "data": "2026-12-28 23:10",
+ "data": "2026-12-28 23:17",
  "program": "VENDO PHARMA",
- "semnatura": "p2SwdxH0f05vsHAZ2SrUQeiai70QZqdu4DidLkF3fvXD0gX/ixMPq98gAmsHBNWsBcWkqP7DufENvW/qQqqjAw=="
+ "semnatura": "xtiMDc9jo9m6pRuJ3G+3f9hg6RIxeG1LHaBAP86HkMkyM9lT0yw9f8OE87F7s8Ms/JNuRnZaEKmUGLfE7pKJCg=="
 }
