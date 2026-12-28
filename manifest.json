@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.30",
- "descriere": "SER: origine prescriptie, tip act beneficiar si proba XML individuala AB din registrul local. Manual actualizat.",
- "pachet": "pachete/0.1.30.bin",
- "sha256": "80d17cb43f98ca7fbfd1ae8eddc2c8d50099c95983ac6cf0bf6550e707e9cd70",
- "marime": 7109097,
+ "versiune": "0.1.31",
+ "descriere": "SER: retururi pe factura, gestiuni multiple ale aceluiasi punct, transferuri interne reconciliate. Manual actualizat.",
+ "pachet": "pachete/0.1.31.bin",
+ "sha256": "034f54236da70a30bf4ebe9d54eeeae77710f8201ccd821278c82cb0ebf75b45",
+ "marime": 7110875,
  "catre": "toti",
- "data": "2026-12-28 08:55",
+ "data": "2026-12-28 09:00",
  "program": "VENDO PHARMA",
- "semnatura": "0TxRbB1xxUFNzyudNH4X9adyoY10WNv+V7T6io2Ev9xL07/NmLWS1jzLolbZyPG4A3RfwhVm5eGA80v7SR/MAQ=="
+ "semnatura": "hEsA5zVuI4AzQZgVfbJ6z0AARmoyQxikmP1FbxvX/MKpMgTxW+0SEXz/dS0YTV3lktpkt4SF14rWQ3CWJBhSAg=="
 }
