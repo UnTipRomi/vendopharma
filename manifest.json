@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.51",
- "descriere": "SER: proba transport revizie, adaptor HTTPS si coada productie cu transmisie dezactivata; teste locale si sintetice. Manual actualizat.",
- "pachet": "pachete/0.1.51.bin",
- "sha256": "f2284fdbcc33c6309a999af9610743be06ece41b9fbd7f3b78cf2d5d86613f6c",
- "marime": 7159900,
+ "versiune": "0.1.52",
+ "descriere": "Reteta scanata si reteta manual cu ferestre noi si campurile cerute de CNAS; medicul cautat dupa nume sau adaugat de mana; imputernicit; lista De validat; meniuri mai simple; reparatii dupa audit. Manual actualizat.",
+ "pachet": "pachete/0.1.52.bin",
+ "sha256": "2b44e777fee9b1635e88bdb323b297f5634529f13e8da6a05bf610eebe7e2e9c",
+ "marime": 7266584,
  "catre": "toti",
- "data": "2026-12-28 23:28",
+ "data": "2026-12-29 10:45",
  "program": "VENDO PHARMA",
- "semnatura": "0iwoWoX4vP9YEk4gIQlf5YOgSGWeMsbMUBs9qzDWxeoUOdorrg7KXOX4JuJz3cYxKUZGTok10lKWO6pN5xFMCw=="
+ "semnatura": "cUxq4UPV3urF+oQ1jBagU8vE7GF1DM3LGST1X0tnMDicHRwjRJME8lUsh9+AKo5OpjQD4LEd1Bs78Zq2vLUMDA=="
 }
