@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.52",
- "descriere": "Reteta scanata si reteta manual cu ferestre noi si campurile cerute de CNAS; medicul cautat dupa nume sau adaugat de mana; imputernicit; lista De validat; meniuri mai simple; reparatii dupa audit. Manual actualizat.",
- "pachet": "pachete/0.1.52.bin",
- "sha256": "2b44e777fee9b1635e88bdb323b297f5634529f13e8da6a05bf610eebe7e2e9c",
- "marime": 7266584,
+ "versiune": "0.1.67",
+ "descriere": "Vendo Pharma 0.1.67. Program mai usor: s-au scos partile de magazin care nu se folosesc in farmacie (productie, revizii cu SMS, caietul de lipsuri, lucrari cu deviz, cantar, factura din poza). Bonul are coloana Buc, iar F6 lucreaza numai cu bucati intregi. Exemplele din ferestre sunt de farmacie. Datele vechi raman. Incasarea a ramas neschimbata.",
+ "pachet": "pachete/0.1.67.bin",
+ "sha256": "b75152b85d9889df35df3657027d9e308ab1ff5eb5d6f8b9fcf36bd1027812c5",
+ "marime": 7290270,
  "catre": "toti",
- "data": "2026-12-29 10:45",
+ "data": "2026-12-30 21:16",
  "program": "VENDO PHARMA",
- "semnatura": "cUxq4UPV3urF+oQ1jBagU8vE7GF1DM3LGST1X0tnMDicHRwjRJME8lUsh9+AKo5OpjQD4LEd1Bs78Zq2vLUMDA=="
+ "semnatura": "9HBvQyHHLPdmu3KxIq+cf+PkJD74VDKSX2+2pYKsrOV92ybNAB4w2bClZM05t4bWLs4DGEZa/vHGIy1g60OYDw=="
 }
