@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.67",
- "descriere": "Vendo Pharma 0.1.67. Program mai usor: s-au scos partile de magazin care nu se folosesc in farmacie (productie, revizii cu SMS, caietul de lipsuri, lucrari cu deviz, cantar, factura din poza). Bonul are coloana Buc, iar F6 lucreaza numai cu bucati intregi. Exemplele din ferestre sunt de farmacie. Datele vechi raman. Incasarea a ramas neschimbata.",
- "pachet": "pachete/0.1.67.bin",
- "sha256": "b75152b85d9889df35df3657027d9e308ab1ff5eb5d6f8b9fcf36bd1027812c5",
- "marime": 7290270,
+ "versiune": "0.1.68",
+ "descriere": "Vendo Pharma 0.1.68. Loturile care expira se anunta cu 90 de zile inainte. Receptia arata toate coloanele, iar pretul de vanzare se poate scrie si cu TVA. Medicamentul nou porneste cu TVA 11% si CUT. Fisa de magazie nu mai ramane sub meniu. Factura din aviz are scadenta. Vanzari pe furnizori ia furnizorul din receptie. Incasarea a ramas neschimbata.",
+ "pachet": "pachete/0.1.68.bin",
+ "sha256": "20e169f19625cdfe21b7d669614ce5d9948216cc528e38007b1790cb4f92b15e",
+ "marime": 7293977,
  "catre": "toti",
- "data": "2026-12-30 21:16",
+ "data": "2026-12-30 23:34",
  "program": "VENDO PHARMA",
- "semnatura": "9HBvQyHHLPdmu3KxIq+cf+PkJD74VDKSX2+2pYKsrOV92ybNAB4w2bClZM05t4bWLs4DGEZa/vHGIy1g60OYDw=="
+ "semnatura": "X9t9Bb4jcp7DFW8TxrkvEE1r6GZ5ie+IExWDkSp8Dh4vS0QUS5xCITi/hyGX1kyzRTAKxYsAJqRX+pXm0MwSDw=="
 }
