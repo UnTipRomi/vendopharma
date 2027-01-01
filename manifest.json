@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.80",
- "descriere": "Vendo Pharma 0.1.80. Utilizatori si drepturi: bifa Fara parola, pusa numai de administrator, pe server si pe statii.",
- "pachet": "pachete/0.1.80.bin",
- "sha256": "e90243c9172e4d2edd6c7356555f23a12faa3cfffcbc546b1ef174fc86fc81c9",
- "marime": 7355738,
+ "versiune": "0.1.82",
+ "descriere": "Vendo Pharma 0.1.82. Diagnostic: Salveaza raportul, in Descarcari. Casa de marcat aleasa in instaler se inscrie singura pe server.",
+ "pachet": "pachete/0.1.82.bin",
+ "sha256": "9dc4d69dc88902be205364a0b32cc07354b03336e966c6b304d88b46173660a3",
+ "marime": 7357080,
  "catre": "toti",
- "data": "2027-01-01 14:43",
+ "data": "2027-01-01 17:47",
  "program": "VENDO PHARMA",
- "semnatura": "JntQpwLSJIjqvsKFi1tiQyqXRh08dmdDMvyB1Cg9FMJ8ySJHMNL/ovWnAkqC3yNjCMfSnJW8k/JCihgK4gm8CA=="
+ "semnatura": "EPBiZIfQAmSiA/ia7Qt+DWgzHJ//M7cWiEGuzbsQxJlI18e4L+oKIlmPqVhor1SS9J7YwOX4rZqLTQD402NmDA=="
 }
