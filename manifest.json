@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.74",
- "descriere": "Vendo Pharma 0.1.74. Semnele aparatelor din bara de jos se strang si revin dintr-o miscare rapida. Restul programului a ramas neschimbat.",
- "pachet": "pachete/0.1.74.bin",
- "sha256": "3373d3c50232749411060400069b346b5c7d9d51c2d46f4bc7ebd23d664ad4fa",
- "marime": 7345529,
+ "versiune": "0.1.75",
+ "descriere": "Vendo Pharma 0.1.75. Nomenclatorul publicat in ultima zi a lunii este recunoscut ca bun pentru luna noua. In fereastra cu taste (F1 sau F12) este butonul Deschide manualul.",
+ "pachet": "pachete/0.1.75.bin",
+ "sha256": "5224a80eb8f31e63a13a4545a6ce99c1a8af5ca639e54a0e7d7912913b56738d",
+ "marime": 7345915,
  "catre": "toti",
- "data": "2026-12-31 21:59",
+ "data": "2027-01-01 11:41",
  "program": "VENDO PHARMA",
- "semnatura": "M1tufQWqrEELSTe4AvNqkWKKHnuIjky4h5nWoE/DwAGTY5hyUFhw/EFMODRSpV1BCIPVbbRa5HQUBdat2g4pDQ=="
+ "semnatura": "CxR5p0n1tqWSaffxnmu0TADp0GwEXeeJQOrSuwdT8oE7bvwG7pIJ+eIGSl/c1hRw/6ZD+v165gSuTCTIVkwtDQ=="
 }
