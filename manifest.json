@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.75",
- "descriere": "Vendo Pharma 0.1.75. Nomenclatorul publicat in ultima zi a lunii este recunoscut ca bun pentru luna noua. In fereastra cu taste (F1 sau F12) este butonul Deschide manualul.",
- "pachet": "pachete/0.1.75.bin",
- "sha256": "5224a80eb8f31e63a13a4545a6ce99c1a8af5ca639e54a0e7d7912913b56738d",
- "marime": 7345915,
+ "versiune": "0.1.76",
+ "descriere": "Vendo Pharma 0.1.76. Decontari: ID-ul pentru e-Factura se ia singur de la CNAS, cu buton si scris de mana. e-Factura: raspunsul ANAF vine singur, iar factura respinsa se anunta. Borderoul pensionarilor: suma din titlu se schimba dupa luna.",
+ "pachet": "pachete/0.1.76.bin",
+ "sha256": "e62cfc67fb7d138c4bfff451c7d0cb0cf073ebc8111a980ea166737e3509995d",
+ "marime": 7348481,
  "catre": "toti",
- "data": "2027-01-01 11:41",
+ "data": "2027-01-01 12:11",
  "program": "VENDO PHARMA",
- "semnatura": "CxR5p0n1tqWSaffxnmu0TADp0GwEXeeJQOrSuwdT8oE7bvwG7pIJ+eIGSl/c1hRw/6ZD+v165gSuTCTIVkwtDQ=="
+ "semnatura": "8voepVWrxnL7zt+OQ6jfn5X/W1UM0UUX47IqjaplERqoDN48sPGfFkwtGMFwFoXiwVhuYBEWvD6s1vICwv3AAw=="
 }
