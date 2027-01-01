@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.78",
- "descriere": "Vendo Pharma 0.1.78. Licenta suspendata: ecranul se inchide la intrarea in program si, pe casele legate la server, in cel mult un minut.",
- "pachet": "pachete/0.1.78.bin",
- "sha256": "af4371d58ca04b3d29b9cede2110274e0a3a0bc3c2d342fb2969ba0126f6c9cc",
- "marime": 7352467,
+ "versiune": "0.1.79",
+ "descriere": "Vendo Pharma 0.1.79. Curentul luat in timpul unei restaurari sau al unei actualizari nu mai lasa programul blocat.",
+ "pachet": "pachete/0.1.79.bin",
+ "sha256": "19985de396a617955c2b4fa9686609f17c0062ca4372f99699912be94a4b06e9",
+ "marime": 7354938,
  "catre": "toti",
- "data": "2027-01-01 13:56",
+ "data": "2027-01-01 14:30",
  "program": "VENDO PHARMA",
- "semnatura": "d2fIMRdxjgTe36y7XksHbt7gm4r6/viCDpAEiEgY8ytB+32OPC5HYfqDa3IQhZnzWPbmUBgpJH/nP3O3F+XGBQ=="
+ "semnatura": "EuAnWzMQXBU0hGwcdhxoUjJ8Zi2gJpJ5aTTN0F6Ai67Piee715PTJPwseikRAEoEEzTgRDPtKTpEkyinY6yjCw=="
 }
