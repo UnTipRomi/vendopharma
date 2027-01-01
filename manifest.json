@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.77",
- "descriere": "Vendo Pharma 0.1.77. Licenta neplatita poate fi suspendata de furnizorul programului, dupa o instiintare cu data.",
- "pachet": "pachete/0.1.77.bin",
- "sha256": "5f88bd32cd2d7521d39552a9ecedfd0846a59203b1bf1e68017a90f61cf80016",
- "marime": 7352361,
+ "versiune": "0.1.78",
+ "descriere": "Vendo Pharma 0.1.78. Licenta suspendata: ecranul se inchide la intrarea in program si, pe casele legate la server, in cel mult un minut.",
+ "pachet": "pachete/0.1.78.bin",
+ "sha256": "af4371d58ca04b3d29b9cede2110274e0a3a0bc3c2d342fb2969ba0126f6c9cc",
+ "marime": 7352467,
  "catre": "toti",
- "data": "2027-01-01 13:15",
+ "data": "2027-01-01 13:56",
  "program": "VENDO PHARMA",
- "semnatura": "zkvc/JreZ8H6ysouYz9rsz7Mt4jDPF+qfErmjtj6KrBTGm6MyCd93GGKvvp59PBWnOgDqgmZdeLjO+rQtT7uCg=="
+ "semnatura": "d2fIMRdxjgTe36y7XksHbt7gm4r6/viCDpAEiEgY8ytB+32OPC5HYfqDa3IQhZnzWPbmUBgpJH/nP3O3F+XGBQ=="
 }
