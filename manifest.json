@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.79",
- "descriere": "Vendo Pharma 0.1.79. Curentul luat in timpul unei restaurari sau al unei actualizari nu mai lasa programul blocat.",
- "pachet": "pachete/0.1.79.bin",
- "sha256": "19985de396a617955c2b4fa9686609f17c0062ca4372f99699912be94a4b06e9",
- "marime": 7354938,
+ "versiune": "0.1.80",
+ "descriere": "Vendo Pharma 0.1.80. Utilizatori si drepturi: bifa Fara parola, pusa numai de administrator, pe server si pe statii.",
+ "pachet": "pachete/0.1.80.bin",
+ "sha256": "e90243c9172e4d2edd6c7356555f23a12faa3cfffcbc546b1ef174fc86fc81c9",
+ "marime": 7355738,
  "catre": "toti",
- "data": "2027-01-01 14:30",
+ "data": "2027-01-01 14:43",
  "program": "VENDO PHARMA",
- "semnatura": "EuAnWzMQXBU0hGwcdhxoUjJ8Zi2gJpJ5aTTN0F6Ai67Piee715PTJPwseikRAEoEEzTgRDPtKTpEkyinY6yjCw=="
+ "semnatura": "JntQpwLSJIjqvsKFi1tiQyqXRh08dmdDMvyB1Cg9FMJ8ySJHMNL/ovWnAkqC3yNjCMfSnJW8k/JCihgK4gm8CA=="
 }
