@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.76",
- "descriere": "Vendo Pharma 0.1.76. Decontari: ID-ul pentru e-Factura se ia singur de la CNAS, cu buton si scris de mana. e-Factura: raspunsul ANAF vine singur, iar factura respinsa se anunta. Borderoul pensionarilor: suma din titlu se schimba dupa luna.",
- "pachet": "pachete/0.1.76.bin",
- "sha256": "e62cfc67fb7d138c4bfff451c7d0cb0cf073ebc8111a980ea166737e3509995d",
- "marime": 7348481,
+ "versiune": "0.1.77",
+ "descriere": "Vendo Pharma 0.1.77. Licenta neplatita poate fi suspendata de furnizorul programului, dupa o instiintare cu data.",
+ "pachet": "pachete/0.1.77.bin",
+ "sha256": "5f88bd32cd2d7521d39552a9ecedfd0846a59203b1bf1e68017a90f61cf80016",
+ "marime": 7352361,
  "catre": "toti",
- "data": "2027-01-01 12:11",
+ "data": "2027-01-01 13:15",
  "program": "VENDO PHARMA",
- "semnatura": "8voepVWrxnL7zt+OQ6jfn5X/W1UM0UUX47IqjaplERqoDN48sPGfFkwtGMFwFoXiwVhuYBEWvD6s1vICwv3AAw=="
+ "semnatura": "zkvc/JreZ8H6ysouYz9rsz7Mt4jDPF+qfErmjtj6KrBTGm6MyCd93GGKvvp59PBWnOgDqgmZdeLjO+rQtT7uCg=="
 }
