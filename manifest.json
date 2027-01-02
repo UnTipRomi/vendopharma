@@ -1,11 +1,11 @@
 {
- "versiune": "0.1.82",
- "descriere": "Vendo Pharma 0.1.82. Diagnostic: Salveaza raportul, in Descarcari. Casa de marcat aleasa in instaler se inscrie singura pe server.",
- "pachet": "pachete/0.1.82.bin",
- "sha256": "9dc4d69dc88902be205364a0b32cc07354b03336e966c6b304d88b46173660a3",
- "marime": 7357080,
+ "versiune": "0.1.83",
+ "descriere": "Vendo Pharma 0.1.83. Contractele CAS raman toate, fiecare luna cu contractul ei. Alegi semnatura cu care se lucreaza la CNAS. Aceeasi cutie nu se mai socoteste de doua ori pe telefon.",
+ "pachet": "pachete/0.1.83.bin",
+ "sha256": "a25715b2c79ac973869723870c6348dd68228afcdb07e1b24063f57b0b080306",
+ "marime": 7359428,
  "catre": "toti",
- "data": "2027-01-01 17:47",
+ "data": "2027-01-02 12:06",
  "program": "VENDO PHARMA",
- "semnatura": "EPBiZIfQAmSiA/ia7Qt+DWgzHJ//M7cWiEGuzbsQxJlI18e4L+oKIlmPqVhor1SS9J7YwOX4rZqLTQD402NmDA=="
+ "semnatura": "tOEQ7iBWBIUnH0ZYfncW7VIjbpQaWLAep2tkzUTBUvoB76CzmtkRjaI9L9eEIeWEImgkRI7awttLKeaP4G8yAw=="
 }
